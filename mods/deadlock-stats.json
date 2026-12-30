@@ -1,0 +1,38 @@
+{
+  "id": "deadlock-stats",
+  "title": "Deadlock Stats",
+  "availability": "available",
+  "isNsfw": false,
+  "description": "Статистика акаунта на сторінці профілю, а в матчі значки паті на Escape.",
+  "author": "Mitlosh",
+  "contentType": "hud",
+  "tags": [
+    "stats",
+    "profile"
+  ],
+  "homepageUrl": "../",
+  "updatedAt": "2026-12-30T17:12:04.464Z",
+  "release": {
+    "id": "release-2",
+    "contentRevision": "b2ccf73208b4771229ab2ab7d2d51fd07c4f8ef8f1699161f5411604a907b0dd",
+    "version": "2",
+    "publishedAt": "2026-12-30T17:12:04.464Z",
+    "installation": {
+      "mode": "manual"
+    },
+    "artifacts": [
+      {
+        "id": "mod",
+        "filename": "deadlock-stats.vpk",
+        "format": "vpk",
+        "download": {
+          "url": "../files/deadlock-stats-2.vpk"
+        },
+        "size": 166343,
+        "hashes": {
+          "sha256": "b2ccf73208b4771229ab2ab7d2d51fd07c4f8ef8f1699161f5411604a907b0dd"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format": "dmm-source",
+  "protocolVersion": "1.0",
+  "sourceId": "mitlosh-deadlock-stats",
+  "name": "Deadlock Stats",
+  "gameId": "deadlock",
+  "description": "Статистика акаунта у профілі Deadlock.",
+  "homepageUrl": "./",
+  "catalog": { "kind": "static", "indexUrl": "./catalog.json" },
+  "networkOrigins": {
+    "api": ["https://mitlosh.github.io"],
+    "downloads": ["https://mitlosh.github.io"],
+    "media": []
+  }
+}
